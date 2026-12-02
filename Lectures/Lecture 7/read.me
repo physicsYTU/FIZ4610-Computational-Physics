@@ -1,0 +1,22 @@
+ODE
+
+The key to successfully solving many differential equations is correctly classifying the equations, putting them into a standard form and then picking the appropriate solver. 
+You must be able to determine if an equation is:
+
+An ordinary differential equation  𝑌′=𝑓(𝑥,𝑌)  with
+initial values (good support in python/numpy/scipy)
+boundary values (not difficult to write code for simple cases)
+Delay differential equation
+Differential algebraic equations
+A partial differential equation
+
+
+The following sections will illustrate the methods for solving these kinds of equations.
+
+Integrate this ordinary differential equation (ode):
+
+$$\frac{dy}{dt} = y(t)$$
+
+over the time span of 0 to 2. The initial condition is y(0) = 1.
+
+to solve this equation, you need to create a function of the form: dydt = f(y, t) and then use one of the odesolvers, e.g. odeint.
