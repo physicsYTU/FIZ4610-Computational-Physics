@@ -44,7 +44,7 @@ print(Calculated Integral:, result) <br>
 
 
 *Q5*	In celestial mechanics, determining the position of an orbiting body as a function of time requires solving Kepler’s Equation:
-$$\boldsymbol{f}\left(\boldsymbol{E}\right)=\boldsymbol{E}-\boldsymbol{e}\operatorname{\mathbf{sin}}{\left(\boldsymbol{E}\right)}-\boldsymbol{M}=0$$ 
+$\boldsymbol{f}\left(\boldsymbol{E}\right)$=$\boldsymbol{E}-\boldsymbol{e}\operatorname{\mathbf{sin}}{\left(\boldsymbol{E}\right)}-\boldsymbol{M}=0$ 
 where E is the eccentric anomaly (the unknown root we want to find), e is the orbital eccentricity $0≤e<1$, M is the mean anomaly (proportional to time). 
 
 Complete the Python code below using the Newton-Raphson method to find the eccentric anomaly E for a given mean anomaly M and eccentricity e. The Newton-Raphson update formula is given
