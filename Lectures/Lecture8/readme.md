@@ -47,7 +47,7 @@ print(Calculated Integral:, result) <br>
 
 
 $\boldsymbol{f}\left(\boldsymbol{E}\right)$=$\boldsymbol{E}-\boldsymbol{e}\operatorname{\mathbf{sin}}{\left(\boldsymbol{E}\right)}-\boldsymbol{M}$=$0$ 
-
+$\boldsymbol{f}\left(\boldsymbol{E}\right)=\boldsymbol{E}-\boldsymbol{e}\operatorname{\mathbf{sin}}{\left(\boldsymbol{E}\right)}-\boldsymbol{M}=0$
 
 where E is the eccentric anomaly (the unknown root we want to find), e is the orbital eccentricity $0≤e<1$, M is the mean anomaly (proportional to time). 
 
