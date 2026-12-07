@@ -7,8 +7,8 @@
 				4	  64<br>
 				5.   125<br>
      		
-	a. Given the following table of function values, what is the central difference approximation for f'(4)?
-	b. Write a computer program to evaluate the second derivative of a function  $f(x) = sin⁡(x)+ln⁡(x+1)$ using the Richardson Extrapolation Approximation method.
+a. Given the following table of function values, what is the central difference approximation for f'(4)?
+b. Write a computer program to evaluate the second derivative of a function  $f(x) = sin⁡(x)+ln⁡(x+1)$ using the Richardson Extrapolation Approximation method.
 
 
 *Q3*	Write a function for calculating the value $e^{x}$ function from their power-series expansion. The inputs of your program are x and n.
@@ -25,25 +25,18 @@ Derive the general for the n-th term of this product expansion and write out the
 `
 import numpy as np
 
-def f(x)                       		 	# İntegrali alınacak fonksiyon: f(x) = x^2 + 1     
-
-	return x^2 + 1
-
-def trapezoidal_rule(a, b, n)	       	# a: alt sınır, b: üst sınır, n: aralık sayısı
-
-   h = (b - a) / n
-
-   x = np.linspace(a, b, n + 1)
-
-   y = function(x) 
-
-   integral = h/2*y[0]+2*np.sum(y[1:-1])+y[-1]      # Trapezoidal Rule
-
-   return integral				  
-
-result = trapezoidal_rule(0, 2, 2) 		       # Test: [0, 2], n = 2
-
-print(Calculated Integral:, result) 
+def f(x)      <br>                 		 	
+#İntegrali alınacak fonksiyon: f(x) = x^2 + 1     <br>
+	return x^2 + 1<br>
+def trapezoidal_rule(a, b, n)	<br>       	
+#a: alt sınır, b: üst sınır, n: aralık sayısı<br>
+   h = (b - a) / n<br>
+   x = np.linspace(a, b, n + 1)<br>
+   y = function(x) <br>
+   integral = h/2*y[0]+2*np.sum(y[1:-1])+y[-1]   <br>   # Trapezoidal Rule<br>
+   return integral		<br>		  
+result = trapezoidal_rule(0, 2, 2) 		  <br>     # Test: [0, 2], n = 2<br>
+print(Calculated Integral:, result) <br>
 
 `
 
