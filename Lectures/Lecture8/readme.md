@@ -2,8 +2,11 @@
 		How can these errors be reduced?  Explain the terms 'overflow' and 'underflow'. 
 
 
-*Q2*.   x	    3	  4	  5
-        f(x)	27	64	125
+*Q2*.  			 x	   f(x)<br>
+				3	  27<br>
+				4	  64<br>
+				5.   125<br>
+     		
 	a. Given the following table of function values, what is the central difference approximation for f'(4)?
 b. Write a computer program to evaluate the second derivative of a function 
  $f(x) = sin⁡(x)+ln⁡(x+1)$ using the Richardson Extrapolation Approximation method.
