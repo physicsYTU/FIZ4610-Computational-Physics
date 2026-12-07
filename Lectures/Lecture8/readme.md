@@ -72,14 +72,10 @@ def kepler_derivative(E, e_test):
 ___	#2: Write the derivative expression f'(E)
 …
 
-def solve_kepler_newton(M, e_test, E=1.0, tol=1e-7, max_iter=100):
-
-	for i in range(max_iter):
-
-		f = kepler_function(E, M, e_test)
-
-		df = kepler_derivative(E, e_test)
-
+def solve_kepler_newton(M, e_test, E=1.0, tol=1e-7, max_iter=100):<br>
+	for i in range(max_iter):<br>
+		f = kepler_function(E, M, e_test)<br>
+		df = kepler_derivative(E, e_test)<br>
 ___		#3: Implement the Newton-Raphson update step for E_new<br>
 		E_new = ... <br>
         if np.abs(E_new - E) < tol: return E_new, i + 1: <br>#Check for convergence<br>
