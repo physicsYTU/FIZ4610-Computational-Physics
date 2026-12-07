@@ -80,14 +80,10 @@ def solve_kepler_newton(M, e_test, E=1.0, tol=1e-7, max_iter=100):
 
 		df = kepler_derivative(E, e_test)
 
-		#3: Implement the Newton-Raphson update step for E_new
-
-		E_new = ... 
-        
-        if np.abs(E_new - E) < tol: return E_new, i + 1: # Check for convergence
-
-		E = E_new
-
+___		#3: Implement the Newton-Raphson update step for E_new<br>
+		E_new = ... <br>
+        if np.abs(E_new - E) < tol: return E_new, i + 1: <br>#Check for convergence<br>
+		E = E_new<br><br>
 root, iters = solve_kepler_newton(M, e_test)
 
 print( …                                  #print Root and # of iterations on screen 
