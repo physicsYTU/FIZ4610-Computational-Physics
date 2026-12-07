@@ -8,11 +8,10 @@
 				5.   125<br>
      		
 	a. Given the following table of function values, what is the central difference approximation for f'(4)?
-b. Write a computer program to evaluate the second derivative of a function 
- $f(x) = sin⁡(x)+ln⁡(x+1)$ using the Richardson Extrapolation Approximation method.
+	b. Write a computer program to evaluate the second derivative of a function  $f(x) = sin⁡(x)+ln⁡(x+1)$ using the Richardson Extrapolation Approximation method.
 
 
-*Q3*	Write a function for calculating the value e^{x} function from their power-series expansion. The inputs of your program are x and n.
+*Q3*	Write a function for calculating the value $e^{x}$ function from their power-series expansion. The inputs of your program are x and n.
 
 
 $e^{x}=\sum_{n=0}^{\infty } \frac{x^{n}}{n!}=1+\frac{x}{1!}+\frac{x^{2}}{2!}+\frac{x^{3}}{3!}\ldots$
@@ -23,50 +22,78 @@ Derive the general for the n-th term of this product expansion and write out the
 
 *Q4*	The Python code below contains intentional errors. Find and fix them so that the code correctly calculates the integral of $$f\left(x\right)=x^{2}+1$$ over the interval [0, 2] using n = 2 subintervals.
 
-`import numpy as np
+`
+import numpy as np
+
 def f(x)                       		 	# İntegrali alınacak fonksiyon: f(x) = x^2 + 1     
-    return x^2 + 1
+
+	return x^2 + 1
+
 def trapezoidal_rule(a, b, n)	       	# a: alt sınır, b: üst sınır, n: aralık sayısı
+
    h = (b - a) / n
+
    x = np.linspace(a, b, n + 1)
+
    y = function(x) 
+
    integral = h/2*y[0]+2*np.sum(y[1:-1])+y[-1]      # Trapezoidal Rule
+
    return integral				  
+
 result = trapezoidal_rule(0, 2, 2) 		       # Test: [0, 2], n = 2
-print(Calculated Integral:, result) `
+
+print(Calculated Integral:, result) 
+
+`
 
 
 
 *Q5*	In celestial mechanics, determining the position of an orbiting body as a function of time requires solving Kepler’s Equation:    $\boldsymbol{f}\left(\boldsymbol{E}\right)=\boldsymbol{E}-\boldsymbol{e}\operatorname{\mathbf{sin}}{\left(\boldsymbol{E}\right)}-\boldsymbol{M}=0$ where E is the eccentric anomaly (the unknown root we want to find), e is the orbital eccentricity $0≤e<1$, M is the mean anomaly (proportional to time). 
-Complete the Python code below using the Newton-Raphson method to find the eccentric anomaly E for a given mean anomaly M and eccentricity e. The Newton-Raphson update formula is given by:  $ {\ E}_{n+1}=E_{n}-\frac{f\left(E_{n}\right)}{f\prime \left(E_{n}\right)}$
+Complete the Python code below using the Newton-Raphson method to find the eccentric anomaly E for a given mean anomaly M and eccentricity e. The Newton-Raphson update formula is given by:  ${\ E}_{n+1}=E_{n}-\frac{f\left(E_{n}\right)}{f\prime \left(E_{n}\right)}$
 
 
 #Parameters: - M: Mean anomaly (float) - e_test: Orbital eccentricity (float)
-# - E_guess: Initial guess for the eccentric anomaly (float)
-# - tol: Convergence tolerance (float   - max_iter: Maximum number of iterations (int)
+#- E_guess: Initial guess for the eccentric anomaly (float)
+#- tol: Convergence tolerance (float   - max_iter: Maximum number of iterations (int)
 #Returns:-E: The computed eccentric anomaly (root)-iterations: Number of iterations 
+
 `
 import numpy as np
+
 M = 1.0
+
 e = 0.5
+
 def kepler_function(E, M, e_test):
-    # 1: Write the function expression f(E)
+
+	# 1: Write the function expression f(E)
+
 …
 
 def kepler_derivative(E, e_test):    
-    #2: Write the derivative expression f'(E)
+
+	#2: Write the derivative expression f'(E)
 …
 
 def solve_kepler_newton(M, e_test, E=1.0, tol=1e-7, max_iter=100):
-    for i in range(max_iter):
-        f = kepler_function(E, M, e_test)
-        df = kepler_derivative(E, e_test)
-        #3: Implement the Newton-Raphson update step for E_new
-        E_new = ... 
+
+	for i in range(max_iter):
+
+		f = kepler_function(E, M, e_test)
+
+		df = kepler_derivative(E, e_test)
+
+		#3: Implement the Newton-Raphson update step for E_new
+
+		E_new = ... 
         
         if np.abs(E_new - E) < tol: return E_new, i + 1: # Check for convergence
-        E = E_new
+
+		E = E_new
+
 root, iters = solve_kepler_newton(M, e_test)
+
 print( …                                  # print Root and # of iterations on screen 
 
 `
