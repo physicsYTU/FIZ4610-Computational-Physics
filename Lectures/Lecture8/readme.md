@@ -2,10 +2,11 @@
 		How can these errors be reduced?  Explain the terms 'overflow' and 'underflow'. 
 
 
-*Q2*.  			 x	   f(x)<br>
-				3	  27<br>
-				4	  64<br>
-				5.   125<br>
+*Q2*. 
+x	   f(x)<br>
+3	  27<br>
+4	  64<br>
+5.   125<br>
      		
 a. Given the following table of function values, what is the central difference approximation for f'(4)?
 b. Write a computer program to evaluate the second derivative of a function  $f(x) = sin⁡(x)+ln⁡(x+1)$ using the Richardson Extrapolation Approximation method.
@@ -33,7 +34,7 @@ def trapezoidal_rule(a, b, n)	<br>
    h = (b - a) / n<br>
    x = np.linspace(a, b, n + 1)<br>
    y = function(x) <br>
-   integral = h/2*y[0]+2*np.sum(y[1:-1])+y[-1]   <br>   # Trapezoidal Rule<br>
+   integral = h/2 * y[0] + 2 * np.sum(y[1:-1]) + y[-1]   <br>   # Trapezoidal Rule<br>
    return integral		<br>		  
 result = trapezoidal_rule(0, 2, 2) 		  <br>     # Test: [0, 2], n = 2<br>
 print(Calculated Integral:, result) <br>
@@ -52,15 +53,13 @@ Complete the Python code below using the Newton-Raphson method to find the eccen
 #Returns:-E: The computed eccentric anomaly (root)-iterations: Number of iterations 
 
 `
-import numpy as np
+import numpy as np<br>
+M = 1.0<br>
+e = 0.5<br>
 
-M = 1.0
+def kepler_function(E, M, e_test):<br>
 
-e = 0.5
-
-def kepler_function(E, M, e_test):
-
-	# 1: Write the function expression f(E)
+	#1: Write the function expression f(E)<br>
 
 …
 
@@ -87,7 +86,7 @@ def solve_kepler_newton(M, e_test, E=1.0, tol=1e-7, max_iter=100):
 
 root, iters = solve_kepler_newton(M, e_test)
 
-print( …                                  # print Root and # of iterations on screen 
+print( …                                  #print Root and # of iterations on screen 
 
 `
  
