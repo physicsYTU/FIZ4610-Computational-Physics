@@ -48,8 +48,7 @@ $f(E) = E - e sin⁡(E)- M = 0$
 where E is the eccentric anomaly (the unknown root we want to find), e is the orbital eccentricity $0≤e<1$, M is the mean anomaly (proportional to time). 
 
 Complete the Python code below using the Newton-Raphson method to find the eccentric anomaly E for a given mean anomaly M and eccentricity e. The Newton-Raphson update formula is given
-by:  ${E_{n+1} = E_{n} - \frac{f(E_{n})}{f\prime (E_{n})}$
- $E_(n+1)=E_n-f(E_n )/f'(E_n)$
+by:   $E_(n+1)=E_n - f(E_n ) / f'(E_n)$
 
 #Parameters: - M: Mean anomaly (float) - e_test: Orbital eccentricity (float)
 #- E_guess: Initial guess for the eccentric anomaly (float)
