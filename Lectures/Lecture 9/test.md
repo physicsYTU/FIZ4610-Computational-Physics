@@ -9,9 +9,12 @@ b) Write a computer program to implement this method for 100 intervals.
  
 2- Write down the formulae representing the following methods for the numerical evolution of the displacement, y(t), of a body governed by a second-order differential equation
 $y’’(t)=-g$
-i. Simple Euler method
-ii. Improved Euler method
-iii. Euler-Cromer method
+
+a. Simple Euler method
+
+b. Improved Euler method
+
+c. Euler-Cromer method
 
 3-Write a computer program implementing methods for the above system and compare the results.
 
